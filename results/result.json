@@ -1,0 +1,17 @@
+{
+ "name": "vlm_coca",
+ "group": "VLM_A",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, accuracy above chance",
+ "metric": "accuracy (synthetic Sort-of-CLEVR, 200 questions)",
+ "value": 0.41,
+ "chance": 0.35,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.009,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-31 08:56",
+ "notes": "CoCa ViT-B/32 LAION-2B (Yu et al. 2022), OpenCLIP; answers by contrastive scoring of option sentences; weights laion/CoCa-ViT-B-32-laion2B-s13B-b90k; shape 0.670, relation 0.150; parsable replies 200/200; seed 777"
+}
